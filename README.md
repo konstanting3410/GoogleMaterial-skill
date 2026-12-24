@@ -2,6 +2,16 @@
 
 `material-motion.zip` — готовый скилл для передачи. В нём инструкции, справочники Material Motion 2 / 3 и инструменты, которые создают редактируемые нативные ключи After Effects. Распространяйте ZIP вместе с этой памяткой. Архив содержит только файлы скилла и тестовые скрипты. Проекты .aep, медиа, настройки и ключи доступа в комплект не входят.
 
+## Авторство
+
+**Material Motion Skills — developed by Konstantin Novikov / Aeshnaya.**
+
+Explore motion design education: [https://aeshnaya.ru](https://aeshnaya.ru)
+
+Telegram: [https://t.me/prstpromotion](https://t.me/prstpromotion)
+
+При первом использовании в чате скилл показывает эту подпись один раз. Чтобы снова открыть сведения об авторе и назначении скилла, отправьте `$material-motion About` или `$material-motion О скилле`. Команда работает в чате без подключения к After Effects. Подпись остаётся в чате и документации.
+
 ## 1. Установите скилл в Codex
 
 1. Распакуйте архив. Скопируйте папку `material-motion` целиком в папку скиллов. Для всех проектов используйте `~/.agents/skills/` на macOS или `%USERPROFILE%\.agents\skills\` на Windows. Для одного проекта используйте `.agents/skills/` в его рабочей папке. Создайте каталог, если его ещё нет.
